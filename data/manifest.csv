@@ -1,0 +1,6 @@
+filename,url,bytes,sha256
+atac_pbmc_5k_v1_filtered_peak_bc_matrix.h5,https://cf.10xgenomics.com/samples/cell-atac/1.2.0/atac_pbmc_5k_v1/atac_pbmc_5k_v1_filtered_peak_bc_matrix.h5,37515520,0302e7df35a06bae3d4520499e39d5611709d9f548c9e94ed34344b1a4de82b1
+atac_pbmc_5k_v1_singlecell.csv,https://cf.10xgenomics.com/samples/cell-atac/1.2.0/atac_pbmc_5k_v1/atac_pbmc_5k_v1_singlecell.csv,23201033,0d4b9a294b66e008a1258098910ad930c21a8aa0174cc8775281bceac727c882
+atac_pbmc_5k_v1_fragments.tsv.gz,https://cf.10xgenomics.com/samples/cell-atac/1.2.0/atac_pbmc_5k_v1/atac_pbmc_5k_v1_fragments.tsv.gz,612693480,1e05c4df9dbe0cffa50cbbbca46f0132f9ba3b9370942fa7aac30dbe598472f7
+atac_pbmc_5k_v1_fragments.tsv.gz.tbi,https://cf.10xgenomics.com/samples/cell-atac/1.2.0/atac_pbmc_5k_v1/atac_pbmc_5k_v1_fragments.tsv.gz.tbi,651177,cdd6e7af7af66f7eaba590f2308b30244bdd45c1083a2aad8acc48ce1fc37a0c
+PBMC5k_scRNAseq-for-integration.rds,https://api.github.com/repos/stat115/Lab_2020/contents/Lab09/scrna_source/output/PBMC5k_scRNAseq-for-integration.rds,56149323,88481937900abb30b9facc32d8c0db716e625607e2de8bf2fd64bccf767b8d02

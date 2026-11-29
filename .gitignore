@@ -1,0 +1,18 @@
+# Local inputs and generated outputs
+/data/*
+!/data/manifest.csv
+/results/
+/results_recalled/
+/.r-library/
+.venv*/
+__pycache__/
+*.py[cod]
+.Rproj.user/
+.Rhistory
+.RData
+.idea/
+.vscode/
+*.part
+.env
+.DS_Store
+Thumbs.db
